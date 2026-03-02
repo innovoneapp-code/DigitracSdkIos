@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NetworkMode</key>
+	<string>LIVE</string>
+	<key>ProductionURL</key>
+	<string>https://cpmonepaperlessonboardinglive.fmdigione.com/</string>
+	<key>ProductionURL2</key>
+	<string>https://candidateappserviceapi.innov.in/</string>
+	<key>ProductionURL3</key>
+	<string>https://cpmonecandidateappapi.innov.in/</string>
+	<key>ProductionURL4</key>
+	<string>https://cpmoneassociateverifciationzoop.innov.in/</string>
+	<key>StagingURL</key>
+	<string>https://paperlessonboardinglive.innov.in/</string>
+	<key>ProductionURL5</key>
+	<string>https://cpmonedigioneapi.fmdigione.com/</string>
+	<key>ProductionURL6</key>
+	<string>https://cpmoneassociateverifciationzoop.fmdigione.com/</string>
+	<key>ProductionURL7</key>
+	<string>https://cpmone.fmdigione.com/</string>
+	<key>URLPathSubstring</key>
+	<string></string>
+	<key>EnablePullToRefresh</key>
+	<false/>
+</dict>
+</plist>

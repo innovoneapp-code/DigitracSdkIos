@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="19529" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_0" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="19519"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="PlusJakartaDisplay-Regular.otf">
+            <string>PlusJakartaDisplay-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="CustomeTextView" customModule="DigiTrac" customModuleProvider="target">
+            <connections>
+                <outlet property="CuTextView" destination="Nwq-p8-3pw" id="Grl-sR-OVC"/>
+                <outlet property="errorLabel" destination="7dc-rN-VV4" id="4MP-A8-G4k"/>
+                <outlet property="placholderLabel" destination="yRi-xH-SV8" id="fPe-2D-3yS"/>
+                <outlet property="placholderView" destination="ohk-qi-uKf" id="gUu-ze-cZj"/>
+                <outlet property="textFiledBgView" destination="bGS-Aq-6Ud" id="i32-si-2Vd"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="175"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="bGS-Aq-6Ud">
+                    <rect key="frame" x="16" y="10" width="382" height="120"/>
+                    <subviews>
+                        <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" showsHorizontalScrollIndicator="NO" showsVerticalScrollIndicator="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Nwq-p8-3pw">
+                            <rect key="frame" x="16" y="8" width="350" height="104"/>
+                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="104" id="JnR-qr-yN8"/>
+                            </constraints>
+                            <color key="textColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="calibratedRGB"/>
+                            <fontDescription key="fontDescription" name="PlusJakartaDisplay-Regular" family="Plus Jakarta Display" pointSize="14"/>
+                            <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            <dataDetectorType key="dataDetectorTypes" phoneNumber="YES" link="YES" calendarEvent="YES"/>
+                        </textView>
+                    </subviews>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="bottom" secondItem="Nwq-p8-3pw" secondAttribute="bottom" constant="8" id="8bm-kw-czn"/>
+                        <constraint firstAttribute="trailing" secondItem="Nwq-p8-3pw" secondAttribute="trailing" constant="16" id="GkZ-fA-brc"/>
+                        <constraint firstAttribute="height" constant="120" id="MOS-v4-2aL"/>
+                        <constraint firstItem="Nwq-p8-3pw" firstAttribute="top" secondItem="bGS-Aq-6Ud" secondAttribute="top" constant="8" id="ncW-g1-3hN"/>
+                        <constraint firstItem="Nwq-p8-3pw" firstAttribute="leading" secondItem="bGS-Aq-6Ud" secondAttribute="leading" constant="16" id="sdk-xx-2PM"/>
+                    </constraints>
+                </view>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ohk-qi-uKf">
+                    <rect key="frame" x="31" y="0.0" width="65" height="20"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" alpha="0.60000002384185791" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Remark" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="yRi-xH-SV8">
+                            <rect key="frame" x="8" y="0.0" width="49" height="20"/>
+                            <fontDescription key="fontDescription" name="PlusJakartaDisplay-Regular" family="Plus Jakarta Display" pointSize="14"/>
+                            <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="calibratedRGB"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="20" id="BmL-Es-KIK"/>
+                        <constraint firstItem="yRi-xH-SV8" firstAttribute="leading" secondItem="ohk-qi-uKf" secondAttribute="leading" constant="8" id="EUe-p4-oKw"/>
+                        <constraint firstItem="yRi-xH-SV8" firstAttribute="top" secondItem="ohk-qi-uKf" secondAttribute="top" id="Tfg-bm-tTt"/>
+                        <constraint firstAttribute="bottom" secondItem="yRi-xH-SV8" secondAttribute="bottom" id="Zp5-P3-x7I"/>
+                        <constraint firstAttribute="trailing" secondItem="yRi-xH-SV8" secondAttribute="trailing" constant="8" id="eTt-2K-QCb"/>
+                    </constraints>
+                </view>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Please enter your opening reading" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="7dc-rN-VV4">
+                    <rect key="frame" x="36" y="135" width="342" height="21"/>
+                    <constraints>
+                        <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="21" id="2lV-7N-66d"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" name="PlusJakartaDisplay-Regular" family="Plus Jakarta Display" pointSize="12"/>
+                    <color key="textColor" red="0.84313725490000002" green="0.14117647059999999" blue="0.14117647059999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    <nil key="highlightedColor"/>
+                </label>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="7dc-rN-VV4" firstAttribute="trailing" secondItem="bGS-Aq-6Ud" secondAttribute="trailing" constant="-20" id="0Dq-Zl-PXB"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="bGS-Aq-6Ud" secondAttribute="trailing" constant="16" id="6b2-0p-lFt"/>
+                <constraint firstItem="ohk-qi-uKf" firstAttribute="leading" secondItem="bGS-Aq-6Ud" secondAttribute="leading" constant="15" id="a6L-yx-KmU"/>
+                <constraint firstItem="ohk-qi-uKf" firstAttribute="top" secondItem="bGS-Aq-6Ud" secondAttribute="top" constant="-10" id="azW-ff-dEa"/>
+                <constraint firstItem="7dc-rN-VV4" firstAttribute="top" secondItem="bGS-Aq-6Ud" secondAttribute="bottom" constant="5" id="eRz-bF-qUb"/>
+                <constraint firstItem="bGS-Aq-6Ud" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" constant="16" id="hN7-YN-xAZ"/>
+                <constraint firstItem="7dc-rN-VV4" firstAttribute="leading" secondItem="bGS-Aq-6Ud" secondAttribute="leading" constant="20" id="kiq-07-Q8l"/>
+                <constraint firstItem="bGS-Aq-6Ud" firstAttribute="top" secondItem="vUN-kp-3ea" secondAttribute="top" constant="10" id="zuQ-lY-2yr"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="58.125" y="76.58450704225352"/>
+        </view>
+    </objects>
+</document>

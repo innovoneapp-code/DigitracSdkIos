@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23094" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23084"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="PlusJakartaDisplay-Light.otf">
+            <string>PlusJakartaDisplay-Light</string>
+        </array>
+        <array key="PlusJakartaDisplay-Medium.otf">
+            <string>PlusJakartaDisplay-Medium</string>
+        </array>
+        <array key="PlusJakartaDisplay-Regular.otf">
+            <string>PlusJakartaDisplay-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="CompleteProfileCollectionViewCell" id="gTV-IL-0wX" customClass="CompleteProfileCollectionViewCell" customModule="DigitracSDK">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="220"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="220"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="LxH-tF-iCz">
+                        <rect key="frame" x="16" y="16" width="288" height="188"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="HomeProfileComplete" translatesAutoresizingMaskIntoConstraints="NO" id="tyF-NT-ZqC">
+                                <rect key="frame" x="169" y="16" width="103" height="93"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="93" id="JZk-4p-ej3"/>
+                                    <constraint firstAttribute="width" constant="103" id="vgQ-7V-e4M"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="0gF-v1-OUV">
+                                <rect key="frame" x="16" y="16" width="145" height="0.0"/>
+                                <fontDescription key="fontDescription" name="PlusJakartaDisplay-Medium" family="Plus Jakarta Display" pointSize="16"/>
+                                <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <progressView opaque="NO" contentMode="scaleToFill" verticalHuggingPriority="750" progress="0.5" translatesAutoresizingMaskIntoConstraints="NO" id="g1c-Jx-tnb">
+                                <rect key="frame" x="16" y="32" width="137" height="8"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="8" id="yLE-S2-opY"/>
+                                </constraints>
+                                <color key="progressTintColor" red="1" green="0.76862745098039209" blue="0.14117647058823529" alpha="1" colorSpace="calibratedRGB"/>
+                                <color key="trackTintColor" red="0.83921568627450982" green="0.83921568627450982" blue="0.83921568627450982" alpha="1" colorSpace="calibratedRGB"/>
+                            </progressView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="We need a few more details to complete your profile" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="fon-wd-ovu">
+                                <rect key="frame" x="16" y="48" width="137" height="42"/>
+                                <fontDescription key="fontDescription" name="PlusJakartaDisplay-Light" family="Plus Jakarta Display" pointSize="12"/>
+                                <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="calibratedRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="3yp-P1-Wul">
+                                <rect key="frame" x="16" y="100.5" width="137" height="40"/>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="40" id="2qm-OJ-rtm"/>
+                                    <constraint firstAttribute="width" constant="137" id="PuF-mM-6aQ"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="PlusJakartaDisplay-Regular" family="Plus Jakarta Display" pointSize="14"/>
+                                <state key="normal" title="Complete Now">
+                                    <color key="titleColor" name="AccentColor"/>
+                                </state>
+                                <connections>
+                                    <action selector="completeButtonAction:" destination="gTV-IL-0wX" eventType="touchUpInside" id="j1Z-yA-nSe"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <color key="backgroundColor" red="0.0" green="0.3411764705882353" blue="0.97647058823529409" alpha="1" colorSpace="calibratedRGB"/>
+                        <constraints>
+                            <constraint firstItem="tyF-NT-ZqC" firstAttribute="top" secondItem="LxH-tF-iCz" secondAttribute="top" constant="16" id="0b1-PI-fsf"/>
+                            <constraint firstItem="0gF-v1-OUV" firstAttribute="top" secondItem="LxH-tF-iCz" secondAttribute="top" constant="16" id="1Jx-vb-oS8"/>
+                            <constraint firstItem="tyF-NT-ZqC" firstAttribute="leading" secondItem="fon-wd-ovu" secondAttribute="trailing" constant="16" id="1NV-Sw-wDt"/>
+                            <constraint firstItem="tyF-NT-ZqC" firstAttribute="leading" secondItem="g1c-Jx-tnb" secondAttribute="trailing" constant="16" id="EOc-uG-5V2"/>
+                            <constraint firstItem="3yp-P1-Wul" firstAttribute="top" secondItem="fon-wd-ovu" secondAttribute="bottom" constant="10.5" id="LA4-bo-XcN"/>
+                            <constraint firstAttribute="trailing" secondItem="tyF-NT-ZqC" secondAttribute="trailing" constant="16" id="dWG-TA-glq"/>
+                            <constraint firstItem="fon-wd-ovu" firstAttribute="leading" secondItem="LxH-tF-iCz" secondAttribute="leading" constant="16" id="lj4-4F-HYX"/>
+                            <constraint firstItem="0gF-v1-OUV" firstAttribute="leading" secondItem="LxH-tF-iCz" secondAttribute="leading" constant="16" id="mIt-uX-auV"/>
+                            <constraint firstItem="3yp-P1-Wul" firstAttribute="leading" secondItem="LxH-tF-iCz" secondAttribute="leading" constant="16" id="n2T-7M-hy4"/>
+                            <constraint firstItem="tyF-NT-ZqC" firstAttribute="leading" secondItem="0gF-v1-OUV" secondAttribute="trailing" constant="8" id="oK3-cM-CcI"/>
+                            <constraint firstItem="g1c-Jx-tnb" firstAttribute="top" secondItem="0gF-v1-OUV" secondAttribute="bottom" constant="16" id="ozt-XZ-6g0"/>
+                            <constraint firstItem="g1c-Jx-tnb" firstAttribute="leading" secondItem="LxH-tF-iCz" secondAttribute="leading" constant="16" id="tEO-R8-fEd"/>
+                            <constraint firstItem="fon-wd-ovu" firstAttribute="top" secondItem="g1c-Jx-tnb" secondAttribute="bottom" constant="8" id="z0S-13-AAb"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="LxH-tF-iCz" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" constant="16" id="89b-SC-QX9"/>
+                <constraint firstItem="LxH-tF-iCz" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="16" id="MOA-VR-S1D"/>
+                <constraint firstAttribute="bottom" secondItem="LxH-tF-iCz" secondAttribute="bottom" constant="16" id="eAi-7t-1Ll"/>
+                <constraint firstAttribute="trailing" secondItem="LxH-tF-iCz" secondAttribute="trailing" constant="16" id="p2x-V0-TMY"/>
+            </constraints>
+            <connections>
+                <outlet property="bgView" destination="LxH-tF-iCz" id="ctb-bp-VoE"/>
+                <outlet property="completeButton" destination="3yp-P1-Wul" id="O6C-zk-pxC"/>
+                <outlet property="completeLabel" destination="0gF-v1-OUV" id="LGj-E3-4Qt"/>
+                <outlet property="profileCompleteProgressView" destination="g1c-Jx-tnb" id="bl5-Mg-6Tf"/>
+                <outlet property="subTitleLabel" destination="fon-wd-ovu" id="jbq-tT-hKc"/>
+            </connections>
+            <point key="canvasLocation" x="60.869565217391312" y="84.375"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="HomeProfileComplete" width="104" height="94"/>
+        <namedColor name="AccentColor">
+            <color red="0.0" green="0.45899999141693115" blue="0.88999998569488525" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

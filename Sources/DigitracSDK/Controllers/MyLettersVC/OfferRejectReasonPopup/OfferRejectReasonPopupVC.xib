@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23094" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23084"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="OfferRejectReasonPopupVC" customModule="DigiTrac" customModuleProvider="target">
+            <connections>
+                <outlet property="applyButton" destination="7KP-AI-3lg" id="JWp-tx-vgT"/>
+                <outlet property="reasonTextView" destination="rLo-OS-6lD" id="Eqt-Na-1F2"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="GwX-8k-rZ1">
+                    <rect key="frame" x="0.0" y="552" width="393" height="300"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Reason*" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DlQ-61-S2z">
+                            <rect key="frame" x="16" y="16" width="64" height="21"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="21" id="UvJ-if-p4Q"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ALt-4u-G6X">
+                            <rect key="frame" x="352" y="16" width="25" height="25"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="25" id="7GF-Ry-evC"/>
+                                <constraint firstAttribute="height" constant="25" id="Ydx-bZ-Exl"/>
+                            </constraints>
+                            <color key="tintColor" systemColor="systemGray2Color"/>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" image="xmark.circle.fill" catalog="system"/>
+                            <connections>
+                                <action selector="actionCrossButton:" destination="-1" eventType="touchUpInside" id="2IK-6x-sfv"/>
+                            </connections>
+                        </button>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="rLo-OS-6lD" customClass="CustomeTextView" customModule="DigiTrac" customModuleProvider="target">
+                            <rect key="frame" x="0.0" y="47" width="393" height="100"/>
+                            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="100" id="N00-KA-yLa"/>
+                            </constraints>
+                        </view>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="7KP-AI-3lg">
+                            <rect key="frame" x="16" y="210" width="361" height="40"/>
+                            <color key="backgroundColor" red="0.1004989496" green="0.59703756509999995" blue="0.43341586630000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="40" id="Dl1-uh-5xH"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="17"/>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" title="Apply">
+                                <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </state>
+                            <connections>
+                                <action selector="actionApplyButton:" destination="-1" eventType="touchUpInside" id="oMl-8W-Rzu"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <constraints>
+                        <constraint firstItem="rLo-OS-6lD" firstAttribute="top" secondItem="DlQ-61-S2z" secondAttribute="bottom" constant="10" id="2db-s5-ZTX"/>
+                        <constraint firstAttribute="bottom" secondItem="7KP-AI-3lg" secondAttribute="bottom" constant="50" id="50M-mL-0JB"/>
+                        <constraint firstAttribute="trailing" secondItem="ALt-4u-G6X" secondAttribute="trailing" constant="16" id="8Bv-FK-tJ5"/>
+                        <constraint firstAttribute="trailing" secondItem="7KP-AI-3lg" secondAttribute="trailing" constant="16" id="GWU-N6-54h"/>
+                        <constraint firstItem="7KP-AI-3lg" firstAttribute="leading" secondItem="GwX-8k-rZ1" secondAttribute="leading" constant="16" id="KJ7-c6-VOP"/>
+                        <constraint firstItem="DlQ-61-S2z" firstAttribute="leading" secondItem="GwX-8k-rZ1" secondAttribute="leading" constant="16" id="Kby-Y5-5vZ"/>
+                        <constraint firstItem="ALt-4u-G6X" firstAttribute="top" secondItem="GwX-8k-rZ1" secondAttribute="top" constant="16" id="YDc-8M-rz4"/>
+                        <constraint firstItem="rLo-OS-6lD" firstAttribute="leading" secondItem="GwX-8k-rZ1" secondAttribute="leading" id="bw0-6Y-WeD"/>
+                        <constraint firstAttribute="trailing" secondItem="rLo-OS-6lD" secondAttribute="trailing" id="rwP-lf-gDv"/>
+                        <constraint firstItem="DlQ-61-S2z" firstAttribute="top" secondItem="GwX-8k-rZ1" secondAttribute="top" constant="16" id="wyS-6E-ppo"/>
+                        <constraint firstAttribute="height" constant="300" id="xz1-vw-fjf"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="GwX-8k-rZ1" secondAttribute="bottom" id="BZ0-us-MQi"/>
+                <constraint firstItem="GwX-8k-rZ1" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="dtC-tP-WUU"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="GwX-8k-rZ1" secondAttribute="trailing" id="n4t-6b-kTq"/>
+            </constraints>
+            <point key="canvasLocation" x="138" y="20"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="xmark.circle.fill" catalog="system" width="128" height="123"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemGray2Color">
+            <color red="0.68235294117647061" green="0.68235294117647061" blue="0.69803921568627447" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
